@@ -1,0 +1,14 @@
+// Hidden app registration: the homescreen publisher looks the widget's
+// owner up as an app (launch_application) and fails with KErrNotFound
+// without it.
+#include <appinfo.rh>
+UID2 KUidAppRegistrationResourceFile
+UID3 0xE7A3D503
+RESOURCE APP_REGISTRATION_INFO
+    {
+    app_file = "retrobattery";
+    hidden = KAppIsHidden;
+    embeddability = KAppNotEmbeddable;
+    newfile = KAppDoesNotSupportNewFile;
+    launch = KAppLaunchInBackground;
+    }

@@ -1,0 +1,29 @@
+// RetroBattery: battery card on the Nokia 808 (Belle) homescreen.
+TARGET          retrobattery.exe
+TARGETTYPE      exe
+UID             0x0 0xE7A3D503
+SECUREID        0xE7A3D503
+VENDORID        0
+CAPABILITY      ReadUserData WriteUserData ReadDeviceData
+EPOCSTACKSIZE   0x10000
+EPOCHEAPSIZE    0x10000 0x400000
+
+SOURCEPATH      ..\src
+SOURCE          main.cpp hsbridge.cpp
+
+USERINCLUDE     ..\src
+SYSTEMINCLUDE   ..\compat
+SYSTEMINCLUDE   \epoc32\include\belle
+SYSTEMINCLUDE   \epoc32\include
+SYSTEMINCLUDE   \epoc32\include\belle\mw
+SYSTEMINCLUDE   \epoc32\include\belle\stdapis
+SYSTEMINCLUDE   \epoc32\include\belle\stdapis\stlport
+
+LIBRARY         euser.lib efsrv.lib fbscli.lib bitgdi.lib gdi.lib
+LIBRARY         imageconversion.lib etel3rdparty.lib
+LIBRARY         hswidgetpublisher.lib libstdcpp.lib libc.lib
+
+SOURCEPATH      ..\data
+START RESOURCE  retrobattery_reg.rss
+TARGETPATH      \private\10003a3f\apps
+END

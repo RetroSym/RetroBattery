@@ -1,0 +1,6 @@
+cert/
+*.pem
+*.key
+build/
+dist/
+native/out/
