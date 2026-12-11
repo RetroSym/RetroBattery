@@ -73,6 +73,9 @@ Building Belle code with GCCE 3.4.3 needed three workarounds, all in this repo:
   `<stdapis/ /stddef.h>`. The plain C headers must also come before STLport's
   wrappers in the include path.
 
+These workarounds are also published on their own as
+[belle-hswidget-gcce](https://github.com/manojanasuri16/belle-hswidget-gcce).
+
 `publishHsWidget` throws `HsException(-1)` until the widget has been added to
 the homescreen; that is expected and logged. The log is
 `C:\data\retrobattery\log.txt`.
