@@ -82,6 +82,10 @@ the homescreen; that is expected and logged. The log is
 
 UID: `0xE7A3D503` (exe, SID and package).
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). `native/compat/config/stl_epoc.h` is from
