@@ -50,7 +50,7 @@ not possible: every template is full width.
 ## Build
 
 Uses the owner's GnuPoc toolchain (S60 3rd FP2 SDK with GCCE 3.4.3,
-https://github.com/manojanasuri16/symbian-dev-kit). The Belle homescreen
+https://github.com/RetroSym/symbian-dev-kit). The Belle homescreen
 publisher and Open C++ files come from the Nokia Symbian Belle SDK v1.0, which
 is not redistributable, so a script copies them into the FP2 SDK:
 
@@ -74,7 +74,7 @@ Building Belle code with GCCE 3.4.3 needed three workarounds, all in this repo:
   wrappers in the include path.
 
 These workarounds are also published on their own as
-[belle-hswidget-gcce](https://github.com/manojanasuri16/belle-hswidget-gcce).
+[belle-hswidget-gcce](https://github.com/RetroSym/belle-hswidget-gcce).
 
 `publishHsWidget` throws `HsException(-1)` until the widget has been added to
 the homescreen; that is expected and logged. The log is
